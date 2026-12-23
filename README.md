@@ -1,15 +1,15 @@
-# Boost X entry 1222
+# Boost X entry — edition 20261222-2000
 
-Four public quote posts by @FazeaNiki71764 for the make.fun Boost X daily bounty.
+Entry for the make.fun daily Boost X bounty: four public quote posts
+by @FazeaNiki71764, each quoting a different @makefunai pool post.
 
-- Play code: makefun-falconer-veranda-unicorn
-- Bounty: [Boost X](https://make.fun/bounty/boost-x-daily-20261222-2000)
-- Posts are listed in POSTS.json
-- Run `node main.ts` to validate the list
+- Play code: `makefun-falconer-veranda-unicorn`
+- Bounty page: https://make.fun/bounty/boost-x-daily-20261222-2000
+- The four post URLs live in `POSTS.json`
+- Validate them with `node main.ts`
 
-Each quoted pool post was liked before quoting, and every quote text carries
-@makefunai, make.fun, and the edition play code.
-Engagement is left to grow organically on its own, with no bought or coordinated engagement.
+Every quote text contains @makefunai, make.fun, and the play code above.
+Engagement grows organically only; nothing is bought, botted, or coordinated.
 
 ![bounty](https://make.fun/badge/boost-x-daily-20261222-2000.svg)
 ![rank](https://make.fun/badge/boost-x-daily-20261222-2000/asmil-yul/makefun-boost-1222/rank.svg)
