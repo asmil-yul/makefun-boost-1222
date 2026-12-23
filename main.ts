@@ -29,5 +29,5 @@ for (const post of posts) {
   seen.add(post);
 }
 
-console.log(`validated ${seen.size} unique Boost 1222 posts by @FazeaNiki71764 — OK`);
+console.log(`validated ${seen.size} unique Boost 1222 quote posts by @FazeaNiki71764 (play code makefun-falconer-veranda-unicorn) — OK`);
 [...seen].forEach((post, i) => console.log(`${i + 1}. ${post}`));
