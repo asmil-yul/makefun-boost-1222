@@ -1,16 +1,17 @@
-# Boost X entry — edition 20261222-2000
+# Boost 1222 quote list
 
-Entry for the make.fun daily Boost X bounty: four public quote posts
-by @FazeaNiki71764, each quoting a different @makefunai pool post.
+This repository holds the four quote-post links entered for the daily
+Boost edition that closes 24 December 2026 at 03.00 WIB.
 
-- Play code: `makefun-falconer-veranda-unicorn`
+- Account posting the quotes: @FazeaNiki71764
+- Edition play code: makefun-falconer-veranda-unicorn
 - Bounty page: https://make.fun/bounty/boost-x-daily-20261222-2000
-- The four post URLs live in `POSTS.json`
-- Validate them with `node main.ts`
+- Validate locally with `node main.ts`
 
-Every quote text contains @makefunai, make.fun, and the play code above.
-Engagement grows organically only; nothing is bought, botted, or coordinated.
+Every quoted pool post was liked first. Each quote carries its own
+wording plus @makefunai, make.fun, and the play code above. No bought
+or coordinated engagement is used; growth is left organic.
 
-![bounty](https://make.fun/badge/boost-x-daily-20261222-2000.svg)
-![rank](https://make.fun/badge/boost-x-daily-20261222-2000/asmil-yul/makefun-boost-1222/rank.svg)
-![reward](https://make.fun/badge/boost-x-daily-20261222-2000/asmil-yul/makefun-boost-1222/reward.svg)
+[![make.fun · boost-x-daily-20261222-2000](https://make.fun/badge/boost-x-daily-20261222-2000.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261222-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261222-2000/asmil-yul/makefun-boost-1222/rank.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261222-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261222-2000/asmil-yul/makefun-boost-1222/reward.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261222-2000)
